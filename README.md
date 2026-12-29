@@ -8,7 +8,7 @@ The project is also explained in [this paper](https://openaccess.thecvf.com/cont
 Our project's goal was to :
 
 - develop and build a thermal scanner prototype based on an STM32 microcontroller. The developed code allows the user to fuse the images coming from two different cameras (visual and thermal), as well as visualizing the end result thanks to the open source library OpenCV.  
-- crate an automatic labeler for the Infrared images based on the human detection performed on black and white frames. The detection is performed with YOLO.
+- create an automatic labeler for the Infrared images based on the human detection performed on black and white frames. The detection is performed with YOLO.
 
 # Hardware 
 The hardware components that have been used for this project are : 
@@ -17,11 +17,11 @@ The hardware components that have been used for this project are :
 * Lepton Flir v2.0 infra-red camera 
 
 # Code 
-The code is mainly splitted into 2 folders:
+The code is mainly split into 2 folders:
 * `Detection_Code`
    - Python scripts used for seeing in real time the video stream from the microcontroller and save the frames
    - Python scripts used for performing a real time detection and labeling on the incoming stream
-   -  Python scripts used for performin an off line detection and labeling based on a video
+   -  Python scripts used for performing an off line detection and labeling based on a video
 * `STM_Code`
    - STM code developed in the CubeIDE environment for reading the data captured by the two cameras. 
    - Further distinction is made for code which is generic-purpose and code which is specific for a single camera  
